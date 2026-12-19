@@ -1,1 +1,1 @@
-{"builds":[{"imageName":"harbor.cyverse.org/de/subscription-portal","tag":"harbor.cyverse.org/de/subscription-portal:v2027.01.05-rc01@sha256:efad8a4793ddb7376914e2660065f0d9f870b088f0ebd95935861692bc5cbbb7"}]}
+{"builds":[{"imageName":"harbor.cyverse.org/de/subscription-portal","tag":"harbor.cyverse.org/de/subscription-portal:v2027.01.05-rc02@sha256:742dd47fc73eb3a0cb67efa804a047d5727aa873fa1df53df35ad392679ba15a"}]}
